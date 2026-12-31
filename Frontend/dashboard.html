@@ -1,0 +1,257 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>InvoiceTwin | Dashboard</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-logo">IT</div>
+            <div>
+                <h2>InvoiceTwin</h2>
+                <span>Invoice Intelligence</span>
+            </div>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <nav class="navigation">
+            <a href="dashboard.html" class="nav-link active">
+                <span>▦</span> Dashboard
+            </a>
+
+            <a href="upload.html" class="nav-link">
+                <span>↑</span> Document Upload
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>▤</span> Documents
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>⇄</span> Three-Way Matching
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>◈</span> Risk Analysis
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>▧</span> Reports
+            </a>
+
+            <a href="#" class="nav-link">
+                <span>♙</span> Vendors
+            </a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-link">⚙ Settings</a>
+            <a href="login.html" class="nav-link">↪ Logout</a>
+        </div>
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Dashboard</h2>
+                <p>Welcome back! Here's your invoice overview.</p>
+            </div>
+
+            <div class="profile">
+                <div class="profile-icon">A</div>
+                <div>
+                    <strong>Admin User</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- Page Content -->
+        <section class="content">
+
+            <div class="page-heading">
+                <div>
+                    <h1>Overview</h1>
+                    <p>Monitor your invoice verification activities.</p>
+                </div>
+
+                <a href="upload.html" class="primary-btn">
+                    + Upload Documents
+                </a>
+            </div>
+
+
+            <!-- Statistics -->
+            
+<!-- Statistics -->
+<div class="stats-grid">
+
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>Total Invoices</span>
+            <span class="stat-icon blue">▤</span>
+        </div>
+        <h2>0</h2>
+        <p>No documents uploaded</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>Verified</span>
+            <span class="stat-icon green">✓</span>
+        </div>
+        <h2>0</h2>
+        <p>No invoices verified</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>Needs Review</span>
+            <span class="stat-icon orange">!</span>
+        </div>
+        <h2>0</h2>
+        <p>No pending reviews</p>
+    </div>
+
+    <div class="stat-card">
+        <div class="stat-top">
+            <span>High Risk</span>
+            <span class="stat-icon red">⚠</span>
+        </div>
+        <h2>0</h2>
+        <p>No risk assessments</p>
+    </div>
+
+</div>
+
+
+
+            <!-- Chart and Summary -->
+            
+<!-- Chart and Summary -->
+<div class="dashboard-grid">
+
+    <!-- Invoice Activity -->
+    <div class="panel chart-panel">
+
+        <div class="panel-heading">
+            <div>
+                <h3>Invoice Activity</h3>
+                <p>Monthly invoice overview</p>
+            </div>
+
+            <span class="chart-label">2026</span>
+        </div>
+
+        <div class="empty-chart">
+            <p>No invoice activity available yet.</p>
+            <small>Upload documents to view activity.</small>
+        </div>
+
+    </div>
+
+
+    <!-- Verification Status -->
+    <div class="panel">
+
+        <div class="panel-heading">
+            <div>
+                <h3>Verification Status</h3>
+                <p>Current document distribution</p>
+            </div>
+        </div>
+
+        <div class="status-list">
+
+            <div class="status-item">
+                <span class="status-dot green-dot"></span>
+                <span>Verified</span>
+                <strong>0</strong>
+            </div>
+
+            <div class="status-item">
+                <span class="status-dot orange-dot"></span>
+                <span>Needs Review</span>
+                <strong>0</strong>
+            </div>
+
+            <div class="status-item">
+                <span class="status-dot red-dot"></span>
+                <span>High Risk</span>
+                <strong>0</strong>
+            </div>
+
+        </div>
+
+        <div class="summary-note">
+            No documents have been processed yet.
+            Upload documents to begin verification.
+        </div>
+
+    </div>
+
+</div>
+
+
+            <!-- Recent Documents -->
+            <div class="panel recent-panel">
+
+                <div class="panel-heading">
+                    <div>
+                        <h3>Recent Documents</h3>
+                        <p>Latest uploaded invoices</p>
+                    </div>
+
+                    <a href="upload.html" class="view-link">
+                        View all →
+                    </a>
+                </div>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Invoice ID</th>
+                                <th>Vendor</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+    <tr>
+        <td colspan="5" class="empty-state">
+            No documents uploaded yet.
+        </td>
+    </tr>
+</tbody>
+                    </table>
+                </div>
+
+            </div>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

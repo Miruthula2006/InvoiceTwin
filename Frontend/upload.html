@@ -1,0 +1,224 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>InvoiceTwin | Document Upload</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-logo">IT</div>
+            <div>
+                <h2>InvoiceTwin</h2>
+                <span>Invoice Intelligence</span>
+            </div>
+        </div>
+
+        <p class="menu-heading">MAIN MENU</p>
+
+        <nav class="navigation">
+
+            <a href="dashboard.html" class="nav-link">
+                ▦ Dashboard
+            </a>
+
+            <a href="upload.html" class="nav-link active">
+                ↑ Document Upload
+            </a>
+
+            <a href="#" class="nav-link">▤ Documents</a>
+            <a href="#" class="nav-link">⇄ Three-Way Matching</a>
+            <a href="#" class="nav-link">◈ Risk Analysis</a>
+            <a href="#" class="nav-link">▧ Reports</a>
+            <a href="#" class="nav-link">♙ Vendors</a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+            <a href="#" class="nav-link">⚙ Settings</a>
+            <a href="login.html" class="nav-link">↪ Logout</a>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Document Upload</h2>
+                <p>Upload documents for invoice verification.</p>
+            </div>
+
+            <div class="profile">
+                <div class="profile-icon">A</div>
+                <div>
+                    <strong>Admin User</strong>
+                    <small>Administrator</small>
+                </div>
+            </div>
+        </header>
+
+
+        <section class="content">
+
+            <div class="page-heading">
+                <div>
+                    <h1>Upload Documents</h1>
+                    <p>
+                        Upload the required documents to begin
+                        the verification process.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="upload-instructions">
+                <div class="info-icon">i</div>
+
+                <div>
+                    <strong>Three documents are required</strong>
+                    <p>
+                        Upload a supplier invoice, purchase order
+                        and goods receipt note for three-way matching.
+                    </p>
+                </div>
+            </div>
+
+
+            <div class="upload-grid">
+
+                <!-- Invoice -->
+                <div class="upload-card">
+
+                    <div class="document-icon">▤</div>
+
+                    <h3>Supplier Invoice</h3>
+
+                    <p>
+                        Upload the invoice received
+                        from your supplier.
+                    </p>
+
+                    <label class="drop-zone" for="invoiceFile">
+                        <span class="upload-symbol">↑</span>
+                        <strong>Click to upload</strong>
+                        <small>or drag and drop your file</small>
+                        <small>PDF, JPG, PNG</small>
+                    </label>
+
+                    <input type="file"
+                           id="invoiceFile"
+                           class="file-input"
+                           accept=".pdf,.jpg,.jpeg,.png">
+
+                    <div class="file-details" id="invoiceDetails">
+                        No file selected
+                    </div>
+
+                </div>
+
+
+                <!-- Purchase Order -->
+                <div class="upload-card">
+
+                    <div class="document-icon">▧</div>
+
+                    <h3>Purchase Order</h3>
+
+                    <p>
+                        Upload the purchase order
+                        issued to the supplier.
+                    </p>
+
+                    <label class="drop-zone" for="poFile">
+                        <span class="upload-symbol">↑</span>
+                        <strong>Click to upload</strong>
+                        <small>or drag and drop your file</small>
+                        <small>PDF, JPG, PNG</small>
+                    </label>
+
+                    <input type="file"
+                           id="poFile"
+                           class="file-input"
+                           accept=".pdf,.jpg,.jpeg,.png">
+
+                    <div class="file-details" id="poDetails">
+                        No file selected
+                    </div>
+
+                </div>
+
+
+                <!-- GRN -->
+                <div class="upload-card">
+
+                    <div class="document-icon">▣</div>
+
+                    <h3>Goods Receipt Note</h3>
+
+                    <p>
+                        Upload the goods receipt note
+                        or packing slip.
+                    </p>
+
+                    <label class="drop-zone" for="grnFile">
+                        <span class="upload-symbol">↑</span>
+                        <strong>Click to upload</strong>
+                        <small>or drag and drop your file</small>
+                        <small>PDF, JPG, PNG</small>
+                    </label>
+
+                    <input type="file"
+                           id="grnFile"
+                           class="file-input"
+                           accept=".pdf,.jpg,.jpeg,.png">
+
+                    <div class="file-details" id="grnDetails">
+                        No file selected
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="upload-footer">
+
+                <div class="upload-note">
+                    <span>ⓘ</span>
+                    Maximum file size: 10 MB per document.
+                </div>
+
+                <button class="primary-btn"
+                        id="uploadButton"
+                        type="button">
+                    Upload Documents →
+                </button>
+
+            </div>
+
+            <div id="uploadMessage" class="upload-message"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

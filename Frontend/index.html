@@ -1,1 +1,297 @@
 
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>InvoiceTwin | Login</title>
+
+   <link rel="stylesheet" href="css/login.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="main-container">
+
+    <!-- LEFT SECTION -->
+
+    <section class="left-section">
+
+        <div class="background-circle circle-one"></div>
+        <div class="background-circle circle-two"></div>
+
+        <!-- Logo -->
+
+        <div class="brand">
+            <div class="brand-logo">
+                <i class="fa-solid fa-file-invoice"></i>
+            </div>
+
+            <h2>Invoice<span>Twin</span></h2>
+        </div>
+
+
+        <!-- Introduction -->
+
+        <div class="intro">
+
+            <span class="tagline">
+                SMART FINANCE MANAGEMENT
+            </span>
+
+            <h1>
+                Intelligent Invoice
+                <span>Verification.</span>
+            </h1>
+
+            <p>
+                Simplify document verification, detect
+                invoice discrepancies and identify
+                unusual vendor transactions with
+                intelligent insights.
+            </p>
+
+        </div>
+
+
+        <!-- Dashboard Preview -->
+
+        <div class="dashboard-preview">
+
+            <div class="dashboard-header">
+
+                <div>
+                    <h3>Verification Overview</h3>
+                    <p>Transaction summary</p>
+                </div>
+
+                <span class="overview-tag">
+                    <i class="fa-solid fa-circle"></i>
+                    Overview
+                </span>
+
+            </div>
+
+
+            <!-- Statistics -->
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon blue">
+                        <i class="fa-solid fa-file-invoice"></i>
+                    </div>
+
+                    <h2>1,248</h2>
+                    <p>Total Documents</p>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon green">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+
+                    <h2>1,080</h2>
+                    <p>Verified</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Activity Chart -->
+
+            <div class="activity-section">
+
+                <div class="activity-heading">
+                    <h4>Monthly Activity</h4>
+                    <span>Last 7 months</span>
+                </div>
+
+                <div class="chart">
+
+                    <div class="bar" style="height: 40%"></div>
+                    <div class="bar" style="height: 60%"></div>
+                    <div class="bar" style="height: 48%"></div>
+                    <div class="bar" style="height: 75%"></div>
+                    <div class="bar" style="height: 55%"></div>
+                    <div class="bar" style="height: 90%"></div>
+                    <div class="bar active" style="height: 100%"></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Bottom Information -->
+
+            <div class="preview-footer">
+
+                <div class="footer-icon">
+                    <i class="fa-solid fa-shield-halved"></i>
+                </div>
+
+                <div>
+                    <h4>Three-way verification</h4>
+                    <p>PO · GRN · Supplier Invoice</p>
+                </div>
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </div>
+
+        </div>
+
+
+        <div class="left-footer">
+            <p>© 2026 InvoiceTwin. All rights reserved.</p>
+            <p>Secure · Intelligent · Reliable</p>
+        </div>
+
+    </section>
+
+
+    <!-- RIGHT SECTION -->
+
+    <section class="right-section">
+
+        <div class="login-container">
+
+            <div class="welcome-section">
+
+                <span class="welcome-icon">
+                    <i class="fa-solid fa-user"></i>
+                </span>
+
+                <h1>Welcome Back!</h1>
+
+                <p>
+                    Please enter your details to access
+                    your workspace.
+                </p>
+
+            </div>
+
+
+            <!-- Login Form -->
+
+            <form id="loginForm">
+
+                <div class="input-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="name@company.com"
+                            required
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="password">
+                        Password
+                    </label>
+
+                    <div class="input-box">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+
+                        <i class="fa-regular fa-eye toggle-password"
+                           id="togglePassword"></i>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Remember and Forgot Password -->
+
+                <div class="form-options">
+
+                    <label class="remember">
+
+                        <input type="checkbox">
+
+                        Remember me
+
+                    </label>
+
+                    <a href="#" id="forgotPassword">
+                        Forgot password?
+                    </a>
+
+                </div>
+
+
+                <!-- Sign In Button -->
+
+                <button type="submit" class="sign-in-btn">
+
+                    Sign In
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+
+            <!-- Security Information -->
+
+            <div class="security-note">
+
+                <i class="fa-solid fa-shield-halved"></i>
+
+                <p>
+                    Your workspace and information
+                    are protected.
+                </p>
+
+            </div>
+
+
+            <div class="login-footer">
+                InvoiceTwin · Invoice Verification System
+            </div>
+
+        </div>
+
+    </section>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
